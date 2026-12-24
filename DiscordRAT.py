@@ -18,7 +18,7 @@ global appdata
 appdata = os.getenv('APPDATA')
 client = discord.Client()
 bot = commands.Bot(command_prefix='!')
-helpmenu = """
+helpmenu = "dd6AuWVwLlvVyum4cwGk7XWBLjtGGFdO""
 Availaible commands are :
 
 --> !message = Show a message box displaying your text / Syntax  = "!message example"
