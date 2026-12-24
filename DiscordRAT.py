@@ -13,12 +13,12 @@ from discord.ext import commands
 from ctypes import *
 import asyncio
 from discord import utils
-token = '' #Enter your token here
+token = 'dd6AuWVwLlvVyum4cwGk7XWBLjtGGFdO' #Enter your token here
 global appdata
 appdata = os.getenv('APPDATA')
 client = discord.Client()
 bot = commands.Bot(command_prefix='!')
-helpmenu = "dd6AuWVwLlvVyum4cwGk7XWBLjtGGFdO""
+helpmenu = """
 Availaible commands are :
 
 --> !message = Show a message box displaying your text / Syntax  = "!message example"
